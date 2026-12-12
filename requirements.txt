@@ -1,0 +1,24 @@
+# JanKarpertje: Python 3.13, getest op Windows 11, alleen CPU.
+# Installeren (PowerShell):
+#   python -m venv .venv
+#   .\.venv\Scripts\Activate.ps1
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu   # CPU-versie, daarna de rest:
+#   pip install -r requirements.txt
+# Ondergrenzen = de versies waarmee dit is ontwikkeld. Modelgewichten worden bij eerste gebruik gedownload naar models/.
+# Let op: ultralytics installeert zelf nog het "clip"-package voor YOLOE.
+
+fastapi>=0.165
+uvicorn[standard]>=0.54
+python-multipart>=0.0.34
+
+torch>=2.15
+torchvision>=0.29
+ultralytics>=8.4.215        # YOLO26, YOLOE, SAM 2.1 (AGPL-3.0)
+kornia>=0.9.2               # ALIKED + LightGlue
+transformers>=5.23          # DINOv2, CLIP
+timm>=1.0.31                # MegaDescriptor (CC BY-NC 4.0)
+scikit-learn>=1.9           # PCA-kaart in Lab 9
+
+opencv-python>=5.1
+numpy>=2.5
+pillow>=13.0

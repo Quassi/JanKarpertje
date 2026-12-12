@@ -1,0 +1,20 @@
+# Omgeving en caches
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+
+# DATA NOOIT COMMITTEN: foto's (112 van de 416 originelen hebben GPS-coordinaten in de EXIF = visplekken),
+# uitsneden, embeddings, features en galerij zitten allemaal onder data/
+data/
+
+# Modelgewichten (meer dan 1 GB); worden bij eerste gebruik gedownload naar models/
+models/
+
+# Tijdelijk / editor
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
