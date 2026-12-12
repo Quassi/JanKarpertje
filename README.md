@@ -7,7 +7,11 @@ eerste foto van de jonge vis, vóór het uitzetten. Een vangstfoto kan jaren lat
 > **Alleen lokaal draaien.** De app heeft geen login: wie erbij kan, mag uploaden, de galerij wijzigen en alle foto's onder
 > `data/images` opvragen, inclusief de EXIF-gegevens (zoals GPS). Zet hem niet open naar een netwerk of het internet.
 
+**Zelf installeren?** Volg de stap-voor-stap instructie in [INSTALLATIE.md](INSTALLATIE.md).
+
 Achtergrond en opdracht: `jankarpertje-brief.md`. Meetresultaten, lessen en mislukte pogingen: `notes/leerlog.md`.
+
+<img src="poster.png" alt="Poster van JanKarpertje" width="600">
 
 ## Starten (PowerShell, Windows, Python 3.13, alleen CPU)
 ```powershell
